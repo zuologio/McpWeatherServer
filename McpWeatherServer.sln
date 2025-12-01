@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.11205.157 d18.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "McpWeatherServer", "McpWeatherServer.csproj", "{B0956820-0B69-D85D-162D-83576B986F91}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B0956820-0B69-D85D-162D-83576B986F91}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B0956820-0B69-D85D-162D-83576B986F91}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B0956820-0B69-D85D-162D-83576B986F91}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B0956820-0B69-D85D-162D-83576B986F91}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F7B1D16F-9ABB-420F-B5C5-F8ADAA6F331C}
+	EndGlobalSection
+EndGlobal
